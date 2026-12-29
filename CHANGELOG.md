@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.6.7](https://github.com/langestefan/AirspeedVelocity.jl/compare/v0.6.6...v0.6.7) (2026-12-29)
+
+
+### Features
+
+* allow disabling depot caching ([#175](https://github.com/langestefan/AirspeedVelocity.jl/issues/175)) ([4b337e8](https://github.com/langestefan/AirspeedVelocity.jl/commit/4b337e817bd175a1b2153b991989bfa305b49437))
+
+
+### Bug Fixes
+
+* disable per-add auto-precompile when building benchmark env ([#162](https://github.com/langestefan/AirspeedVelocity.jl/issues/162)) ([76d32c1](https://github.com/langestefan/AirspeedVelocity.jl/commit/76d32c122ca015517100754ea5260444281b696e)), closes [#160](https://github.com/langestefan/AirspeedVelocity.jl/issues/160)
+* move away from pull_request_target ([#170](https://github.com/langestefan/AirspeedVelocity.jl/issues/170)) ([29f5dd0](https://github.com/langestefan/AirspeedVelocity.jl/commit/29f5dd022c97b51358715c34516e13fff97d2c16)), closes [#169](https://github.com/langestefan/AirspeedVelocity.jl/issues/169)
+
 ## [0.6.6](https://github.com/MilesCranmer/AirspeedVelocity.jl/compare/v0.6.5...v0.6.6) (2026-10-15)
 
 
